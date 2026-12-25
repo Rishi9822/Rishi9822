@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.go{animation:go 1.8s ease-in-out infinite}@keyframes go{50%{transform:translate(5px,-5px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="260" height="64" fill="#79bffa" /><text x="22" y="41" font-size="24" font-weight="700" fill="#0e1116" text-anchor="start" >LinkedIn</text><g class="go"><path d="M214 41L232 23M218.5 23H232V36.5" fill="none" stroke="#0e1116" stroke-width="3.5"/></g>
+</svg>
