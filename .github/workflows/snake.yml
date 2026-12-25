@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: Rishi9822
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#fe7c75&color_dots=#ebedf0,#a4d5fc,#79bffa,#d1a8fe,#a755fd
+            dist/github-snake-dark.svg?color_snake=#fe7c75&color_dots=#161b22,#055190,#087ad8,#79bffa,#d1a8fe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
